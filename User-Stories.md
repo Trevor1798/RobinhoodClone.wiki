@@ -46,9 +46,10 @@ time-frames.
 * As an authorized user, I want to be able to update my watchlists.
 
 # Transactions:
-### Buy and Sell a Stock
+### Buy and Sell a Stock:
 * As an authorized user, I want to be able to use my buying power to buy and sell stocks/shares.
 
 # Search Stocks:
+### Search For Stock/Stock Details:
 * As an authorized or non authorized user, I want to be able to search specific stocks.
 * As an authorized or non authorized user, I want to be able to filter stocks with a search.
