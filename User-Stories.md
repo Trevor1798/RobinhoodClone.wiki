@@ -24,6 +24,9 @@ time-frames.
 ### Update Portfolio With Buying Power:
 * As an authorized user, I want to be able to fund my account and update my buy power so I can go to the moon!
 
+### Delete Buying Power From Portfolio:
+* As an authorized user, I want to be able remove buying power from my account so I can pay rent!
+
 # Stocks/Stock Details:
 ### View Stocks and Stock Details
 * As an unregistered or registered user, I want to be able to view all stocks along with their specific details.
@@ -42,7 +45,7 @@ time-frames.
 ### Update Watchlist:
 * As an authorized user, I want to be able to update my watchlists.
 
-#Transactions:
+# Transactions:
 ### Buy and Sell a Stock
 * As an authorized user, I want to be able to use my buying power to buy and sell stocks/shares.
 
